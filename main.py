@@ -1,6 +1,15 @@
 from rich import print
 import sys
 
+class workout:
+
+    def __init__(self, name):
+        self.name = name
+
+
+    def changeName(self, newName):
+        self.name = newName
+
 def mainMenu():
     print("***************************************\n"
         "Welcome! Please select an option:\n" 
@@ -15,8 +24,26 @@ def doWorkout():
 
 
 def addWorkout():
-    print("add workout nerd")
+    newWorkout = None
+    done = False
 
+    while not done:
+        name = input("Name of the workout? (type exit to leave)\n")
+
+        if name == "exit":
+            return
+        
+        print(f"You want to add {name} as a new workout")
+        correct = input("Is this correct? (Y/n)")
+
+        if correct == "Y" or correct == "y":
+            newWorkout = workout(name)
+            done = True
+        else:
+            pass
+    return newWorkout
+
+        
 def stats():
     print("look at stats weirdo")
 
