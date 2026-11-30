@@ -34,7 +34,7 @@ def addWorkout():
             return
         
         print(f"You want to add {name} as a new workout")
-        correct = input("Is this correct? (Y/n)")
+        correct = input("Is this correct? (Y/n) ")
 
         if correct == "Y" or correct == "y":
             newWorkout = workout(name)
