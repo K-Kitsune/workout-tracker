@@ -22,6 +22,9 @@ def stats():
 
 
 if __name__ == "__main__":
+
+    print("ts pmo")
+    
     while True:
         mainMenu()
         selection = input("")
